@@ -9,7 +9,7 @@ public class InputHelper {
         System.out.print(prompt);
         if (!SCANNER.hasNextLine()){
             System.out.println();
-            System.out.println("Goodbye");;
+            System.out.println("Goodbye");
             System.exit(0);
         }
         return SCANNER.nextLine().trim();
@@ -20,7 +20,7 @@ public class InputHelper {
             String text = readLine(prompt);
 
             boolean onlyDigits = true;
-            if (text.length() < 1 || text.length() > 9){
+            if (text.isEmpty() || text.length() > 9){
                 onlyDigits = false;
             }
 
@@ -38,7 +38,7 @@ public class InputHelper {
                     return number;
                 }
             }
-            System.out.println(" Please enter a number from " + min + " to" + max + ".");
+            System.out.println("Please enter a number from " + min + " to " + max + ".");
         }
     }
 
@@ -48,7 +48,7 @@ public class InputHelper {
         for (int i = 0; i < options.length; i++) {
             System.out.println(" " + (i + 1) + ". " + options[i]);
         }
-        return readInt("You choice: ", 1, options.length);
+        return readInt("Your choice: ", 1, options.length);
     }
 
     public static boolean askYesNo (String question){
