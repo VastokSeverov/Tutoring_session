@@ -38,7 +38,7 @@ public abstract class LessonDecorator implements Lesson {
     }
 
     @Override
-    public boolean hasOption(String name) {
+    public boolean hasOption(String name){
         return optionName.equals(name) || wrappedLesson.hasOption(name);
     }
 }

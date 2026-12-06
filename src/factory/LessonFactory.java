@@ -13,9 +13,9 @@ public class LessonFactory {
         if (menuChoice == 1){
             return new EnglishLesson();
         } else if (menuChoice == 2){
-            return MathLesson();
+            return new MathLesson();
         } else {
-            return KoreanLesson();
+            return new KoreanLesson();
         }
     }
 
