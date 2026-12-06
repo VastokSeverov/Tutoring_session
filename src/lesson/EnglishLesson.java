@@ -3,7 +3,7 @@ package lesson;
 public class EnglishLesson extends SubjectLesson {
 
     public EnglishLesson() {
-        super("English", 18.00);
+        super("English", 19.99);
     }
 
     @Override
