@@ -38,7 +38,7 @@ public class InputHelper {
                     return number;
                 }
             }
-            System.out.println("Please enter a number from " + min + " to " + max + ".");
+            System.out.println("  Please enter a number from " + min + " to " + max + ".");
         }
     }
 
