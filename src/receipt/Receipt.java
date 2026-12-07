@@ -17,9 +17,9 @@ public class Receipt implements Printable {
     @Override
     public void print() {
         System.out.println();
-        System.out.println("==================================================");
-        System.out.println("  BrightMind Tutoring Centre - RECEIPT " + booking.getBookingId());
-        System.out.println("==================================================");
+        System.out.println("##################################################");
+        System.out.println("  Westside Tutoring Centre - RECEIPT " + booking.getBookingId());
+        System.out.println("##################################################");
         System.out.println("  Customer: " + booking.getCustomer().getName()
                 + " (" + booking.getCustomer().getPhone() + ")");
         System.out.println("--------------------------------------------------");
@@ -32,6 +32,6 @@ public class Receipt implements Printable {
         }
         System.out.println("--------------------------------------------------");
         System.out.println("  TOTAL PAID: " + Money.format(booking.getTotal()) + " (" + paidBy + ")");
-        System.out.println("==================================================");
+        System.out.println("--------------------------------------------------");
     }
 }
