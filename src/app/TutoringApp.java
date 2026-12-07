@@ -67,7 +67,7 @@ public class TutoringApp {
         }
 
         String phone = InputHelper.readLine("Please enter your phone number: ");
-        while (!Customer.isValidNumber(phone)){
+        while (!Customer.isValidPhone(phone)){
             phone = InputHelper.readLine("Please use format +998xxxxxxxxx: ");
         }
         System.out.println("Nice to meet you, " + name.trim() + "!");

@@ -12,7 +12,7 @@ public class Customer {
         return name.trim().matches("[a-zA-Z ]{2,50}");
     }
 
-    public static boolean isValidNumber(String phone) {
+    public static boolean isValidPhone(String phone) {
         return phone.trim().matches("\\+998\\d{9}");
     }
 
